@@ -1,0 +1,28 @@
+{
+  "name": "타임 캘린더",
+  "short_name": "타임캘린더",
+  "description": "태수의 주간 시간 상자 · 타임 캘린더",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#10233A",
+  "theme_color": "#10233A",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    {
+      "name": "주별 사용량 바로 보기",
+      "short_name": "주별 사용량",
+      "description": "주별 시간 사용량 그래프로 바로 이동",
+      "url": "./index.html?tab=trends",
+      "icons": [
+        { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png" }
+      ]
+    }
+  ]
+}
